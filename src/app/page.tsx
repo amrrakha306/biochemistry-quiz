@@ -1279,6 +1279,31 @@ export default function Home() {
                   </motion.div>
                 )}
 
+                {/* Video after comprehensive exam */}
+                {quizMode === 'all' && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.45 }}
+                    className="mb-6"
+                  >
+                    <div className="flex items-center gap-2 mb-2">
+                      <Sparkles className="w-4 h-4" style={{ color: colors.gold }} />
+                      <span className="text-sm font-semibold text-stone-700">
+                        {language === 'ar' ? 'فيديو بعد الامتحان الشامل' : 'Video after the comprehensive exam'}
+                      </span>
+                    </div>
+                    <div className="rounded-2xl overflow-hidden border-2 border-stone-300/50 shadow-md bg-black">
+                      <video
+                        controls
+                        playsInline
+                        className="w-full max-h-80"
+                        src="/biochemistry-quiz/after-exam.mp4"
+                      />
+                    </div>
+                  </motion.div>
+                )}
+
                 {/* Action Buttons */}
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
