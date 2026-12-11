@@ -30,10 +30,10 @@ import {
   RefreshCw,
   Link2
 } from 'lucide-react'
-import { quizPart1, quizPart2 } from '@/lib/quiz-data'
+import { quizParts, allQuestions as allQuestionsData, caseTitles } from '@/lib/quiz-data'
 
-type Screen = 'cover' | 'part1' | 'part2' | 'all' | 'results'
-type QuizMode = 'all' | 'part1' | 'part2'
+type Screen = 'cover' | 'all' | 'results' | `part${number}`
+type QuizMode = 'all' | `part${number}`
 type Language = 'ar' | 'en'
 
 // ═══════════════════════════════════════════════════════════════
@@ -48,7 +48,7 @@ const translations = {
     subtitle: 'امتحان شامل | 248 سؤال',
     questions: 'سؤال',
     unlimited: 'الوقت مفتوح',
-    twoParts: 'جزئين',
+    twoParts: '33 حالة',
     part1: 'الجزء الأول',
     part2: 'الجزء التاني',
     part1Desc: 'السكري ووظائف الكبد',
@@ -98,7 +98,7 @@ const translations = {
     subtitle: 'Comprehensive Quiz | 248 Questions',
     questions: 'Questions',
     unlimited: 'Unlimited',
-    twoParts: 'Two Parts',
+    twoParts: '33 Cases',
     part1: 'Part 1',
     part2: 'Part 2',
     part1Desc: 'Diabetes & Liver Function',
@@ -398,8 +398,7 @@ export default function Home() {
   const [showHint, setShowHint] = useState(false)
   const [shakeFillBlank, setShakeFillBlank] = useState(false)
   const [selectedMatchTerm, setSelectedMatchTerm] = useState<number | null>(null)
-  const [part1Score, setPart1Score] = useState(0)
-  const [part2Score, setPart2Score] = useState(0)
+  const [partScores, setPartScores] = useState<number[]>(() => Array(quizParts.length).fill(0))
   const [showAnswer, setShowAnswer] = useState(false)
   const [answeredQuestions, setAnsweredQuestions] = useState<Set<string>>(new Set())
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null)
@@ -425,18 +424,63 @@ export default function Home() {
     return shuffled
   }
 
-  const allQuestions = useMemo(() => [...quizPart1, ...quizPart2], [])
-  
-  const currentQuiz = currentScreen === 'part1' ? quizPart1 : 
-                      currentScreen === 'part2' ? quizPart2 : 
-                      allQuestions
-  const totalQuestions = quizMode === 'all' ? allQuestions.length : 
-                         quizMode === 'part1' ? quizPart1.length : 
-                         quizPart2.length
-  const totalScore = quizMode === 'all' ? part1Score + part2Score :
-                     quizMode === 'part1' ? part1Score :
-                     part2Score
+  const allQuestions = useMemo(() => allQuestionsData, [])
+
+  const partIndexFromScreen = (screen: Screen): number => {
+    if (screen.startsWith('part')) {
+      const n = parseInt(screen.slice(4), 10)
+      return Number.isFinite(n) ? n - 1 : 0
+    }
+    return -1
+  }
+
+  const partIndexFromMode = (mode: QuizMode): number => {
+    if (mode !== 'all' && mode.startsWith('part')) {
+      const n = parseInt(mode.slice(4), 10)
+      return Number.isFinite(n) ? n - 1 : 0
+    }
+    return -1
+  }
+
+  const partLengths = useMemo(() => quizParts.map(p => p.length), [])
+  const partStarts = useMemo(() => {
+    const starts: number[] = []
+    let acc = 0
+    for (const len of partLengths) {
+      starts.push(acc)
+      acc += len
+    }
+    return starts
+  }, [partLengths])
+
+  const partIndexForQuestion = (qIndex: number): number => {
+    for (let i = partStarts.length - 1; i >= 0; i--) {
+      if (qIndex >= partStarts[i]) return i
+    }
+    return 0
+  }
+
+  const activePartIndex = partIndexFromScreen(currentScreen)
+  const quizPartIndex = partIndexFromMode(quizMode)
+
+  const currentQuiz = activePartIndex >= 0 ? quizParts[activePartIndex] : allQuestions
+  const totalQuestions = quizMode === 'all' ? allQuestions.length : (quizPartIndex >= 0 ? partLengths[quizPartIndex] : allQuestions.length)
+  const totalScore = quizMode === 'all'
+    ? partScores.reduce((a, b) => a + b, 0)
+    : (quizPartIndex >= 0 ? partScores[quizPartIndex] : 0)
   const percentage = Math.round((totalScore / totalQuestions) * 100)
+
+  const awardPoint = () => {
+    const pi = currentScreen === 'all'
+      ? partIndexForQuestion(currentQuestion)
+      : activePartIndex
+    if (pi < 0) return
+    setPartScores(prev => {
+      const next = [...prev]
+      next[pi] = (next[pi] || 0) + 1
+      return next
+    })
+  }
 
   // Initialize shuffled indices when question changes
   useEffect(() => {
@@ -470,17 +514,7 @@ export default function Home() {
     setIsCorrect(correct)
     
     if (correct) {
-      if (currentScreen === 'all') {
-        if (currentQuestion < quizPart1.length) {
-          setPart1Score(prev => prev + 1)
-        } else {
-          setPart2Score(prev => prev + 1)
-        }
-      } else if (currentScreen === 'part1') {
-        setPart1Score(prev => prev + 1)
-      } else {
-        setPart2Score(prev => prev + 1)
-      }
+      awardPoint()
     }
   }
 
@@ -568,18 +602,8 @@ export default function Home() {
       const allCorrect = currentQ.matchingItems.correctMatches.every((correct, idx) => selections[idx] === correct)
       setIsCorrect(allCorrect)
       
-      if (allCorrect) {
-        if (currentScreen === 'all') {
-          if (currentQuestion < quizPart1.length) {
-            setPart1Score(prev => prev + 1)
-          } else {
-            setPart2Score(prev => prev + 1)
-          }
-        } else if (currentScreen === 'part1') {
-          setPart1Score(prev => prev + 1)
-        } else {
-          setPart2Score(prev => prev + 1)
-        }
+      if (allCorrect){
+        awardPoint()
       }
     }
   }
@@ -604,18 +628,8 @@ export default function Home() {
       setIsCorrect(correct)
       setShowHint(false)
       
-      if (correct) {
-        if (currentScreen === 'all') {
-          if (currentQuestion < quizPart1.length) {
-            setPart1Score(prev => prev + 1)
-          } else {
-            setPart2Score(prev => prev + 1)
-          }
-        } else if (currentScreen === 'part1') {
-          setPart1Score(prev => prev + 1)
-        } else {
-          setPart2Score(prev => prev + 1)
-        }
+      if (correct){
+        awardPoint()
       }
     }
   }
@@ -654,8 +668,7 @@ export default function Home() {
     setMatchingSelections({})
     setFillBlankAnswers({})
     setShowAnswer(false)
-    setPart1Score(0)
-    setPart2Score(0)
+    setPartScores(Array(quizParts.length).fill(0))
     setAnsweredQuestions(new Set())
     setIsCorrect(null)
     setQuestionStartTime(Date.now())
@@ -673,18 +686,19 @@ export default function Home() {
     else if (percentage >= 50) gradeEmoji = '👍'
     else gradeEmoji = '💪'
 
-    const modeText = language === 'ar' 
-      ? (quizMode === 'all' ? 'كل الأسئلة' : quizMode === 'part1' ? 'الجزء الأول' : 'الجزء التاني')
-      : (quizMode === 'all' ? 'All Questions' : quizMode === 'part1' ? 'Part 1' : 'Part 2')
+    const modeText = language === 'ar'
+      ? (quizMode === 'all' ? 'كل الأسئلة' : `حالة ${quizPartIndex + 1} - ${caseTitles[quizPartIndex]}`)
+      : (quizMode === 'all' ? 'All Questions' : `Case ${quizPartIndex + 1} - ${caseTitles[quizPartIndex]}`)
 
     if (language === 'ar') {
-      let text = `🎓 *نتيجة امتحان Community Nutrition*\n\n` +
+      let text = `🎓 *نتيجة امتحان الكيمياء الحيوية العملية*\n\n` +
         `📚 *الوضع:* ${modeText}\n` +
         `${gradeEmoji} *النتيجة:* ${totalScore}/${totalQuestions} (${percentage}%)\n`
       
       if (quizMode === 'all') {
-        text += `✅ الجزء الأول: ${part1Score}/${quizPart1.length}\n` +
-                `✅ الجزء التاني: ${part2Score}/${quizPart2.length}\n`
+        for (let i = 0; i < quizParts.length; i++) {
+          text += `✅ ${caseTitles[i]}: ${partScores[i]}/${partLengths[i]}\n`
+        }
       }
       
       text += `\n📝 *إعداد:* Amr Rakha\n` +
@@ -693,13 +707,14 @@ export default function Home() {
 
       window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank')
     } else {
-      let text = `🎓 *Community Nutrition Quiz Result*\n\n` +
+      let text = `🎓 *Clinical Biochemistry Quiz Result*\n\n` +
         `📚 *Mode:* ${modeText}\n` +
         `${gradeEmoji} *Score:* ${totalScore}/${totalQuestions} (${percentage}%)\n`
       
       if (quizMode === 'all') {
-        text += `✅ Part 1: ${part1Score}/${quizPart1.length}\n` +
-                `✅ Part 2: ${part2Score}/${quizPart2.length}\n`
+        for (let i = 0; i < quizParts.length; i++) {
+          text += `✅ ${caseTitles[i]}: ${partScores[i]}/${partLengths[i]}\n`
+        }
       }
       
       text += `\n📝 *Prepared by:* Amr Rakha\n` +
@@ -716,8 +731,7 @@ export default function Home() {
     setSelectedAnswers({})
     setMatchingSelections({})
     setFillBlankAnswers({})
-    setPart1Score(0)
-    setPart2Score(0)
+    setPartScores(Array(quizParts.length).fill(0))
     setShowAnswer(false)
     setAnsweredQuestions(new Set())
     setIsCorrect(null)
@@ -945,133 +959,55 @@ export default function Home() {
                     <p className="text-stone-700 font-semibold text-lg">{t.chooseExam}</p>
                   </div>
 
-                  {/* Part 1 Card */}
-                  <motion.div
-                    whileHover={{ scale: 1.01, y: -2 }}
-                    whileTap={{ scale: 0.99 }}
-                    className="cursor-pointer"
-                    onClick={() => handleStartQuiz('part1')}
-                  >
-                    <div 
-                      className="p-4 rounded-2xl border-2 transition-all duration-300 relative overflow-hidden"
-                      style={{ 
-                        borderColor: colors.accent,
-                        background: `linear-gradient(135deg, ${colors.accent}08, ${colors.accent}15)`
-                      }}
-                    >
-                      <div 
-                        className="absolute top-0 right-0 w-20 h-20 rounded-full opacity-10"
-                        style={{ background: colors.accent, transform: 'translate(30%, -30%)' }}
-                      />
-                      
-                      <div className="relative z-10">
-                        <div className="flex items-center justify-between mb-3">
-                          <div className="flex items-center gap-3">
-                            <div 
-                              className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white text-lg shadow-lg"
-                              style={{ background: `linear-gradient(135deg, ${colors.accent}, ${colors.bronze})` }}
-                            >
-                              1
-                            </div>
-                            <div>
-                              <h3 className="font-bold text-stone-800 text-lg">{t.part1Title}</h3>
-                              <p className="text-xs text-stone-500">{t.part1Desc}</p>
+                  {/* Case cards — each case is its own part */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[28rem] overflow-y-auto pr-1">
+                    {caseTitles.map((title, i) => {
+                      const isEven = i % 2 === 0
+                      const accent = isEven ? colors.accent : colors.gold
+                      const accent2 = isEven ? colors.bronze : colors.primary
+                      return (
+                        <motion.div
+                          key={i}
+                          whileHover={{ scale: 1.01, y: -2 }}
+                          whileTap={{ scale: 0.99 }}
+                          className="cursor-pointer"
+                          onClick={() => handleStartQuiz(`part${i + 1}` as QuizMode)}
+                        >
+                          <div
+                            className="p-3 rounded-2xl border-2 transition-all duration-300 relative overflow-hidden h-full"
+                            style={{
+                              borderColor: accent,
+                              background: `linear-gradient(135deg, ${accent}08, ${accent}15)`
+                            }}
+                          >
+                            <div
+                              className="absolute top-0 right-0 w-16 h-16 rounded-full opacity-10"
+                              style={{ background: accent, transform: 'translate(30%, -30%)' }}
+                            />
+                            <div className="relative z-10">
+                              <div className="flex items-center justify-between gap-2 mb-1">
+                                <div className="flex items-center gap-2 min-w-0">
+                                  <div
+                                    className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-sm shadow-lg shrink-0"
+                                    style={{ background: `linear-gradient(135deg, ${accent}, ${accent2})` }}
+                                  >
+                                    {i + 1}
+                                  </div>
+                                  <h3 className="font-bold text-stone-800 text-sm truncate">{title}</h3>
+                                </div>
+                                <Badge
+                                  className="text-white font-bold px-2 py-0.5 text-xs shrink-0"
+                                  style={{ background: accent }}
+                                >
+                                  {quizParts[i].length} {t.questions}
+                                </Badge>
+                              </div>
                             </div>
                           </div>
-                          <Badge 
-                            className="text-white font-bold px-3 py-1"
-                            style={{ background: colors.accent }}
-                          >
-                            {quizPart1.length} {t.questions}
-                          </Badge>
-                        </div>
-                        
-                        <p className="text-sm text-stone-600 mb-3 flex items-center gap-2">
-                          <BookOpen className="w-4 h-4" style={{ color: colors.accent }} />
-                          {t.part1Topics}
-                        </p>
-                        
-                        <div className="flex flex-wrap gap-2">
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.accent}15`, color: colors.accent }}>
-                            ✓ {t.multipleChoice}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.accent}15`, color: colors.accent }}>
-                            ✓ {t.trueFalse}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.accent}15`, color: colors.accent }}>
-                            ✓ {t.fillBlank}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </motion.div>
-
-                  {/* Part 2 Card */}
-                  <motion.div
-                    whileHover={{ scale: 1.01, y: -2 }}
-                    whileTap={{ scale: 0.99 }}
-                    className="cursor-pointer"
-                    onClick={() => handleStartQuiz('part2')}
-                  >
-                    <div 
-                      className="p-4 rounded-2xl border-2 transition-all duration-300 relative overflow-hidden"
-                      style={{ 
-                        borderColor: colors.gold,
-                        background: `linear-gradient(135deg, ${colors.gold}08, ${colors.gold}15)`
-                      }}
-                    >
-                      <div 
-                        className="absolute top-0 right-0 w-20 h-20 rounded-full opacity-10"
-                        style={{ background: colors.gold, transform: 'translate(30%, -30%)' }}
-                      />
-                      
-                      <div className="relative z-10">
-                        <div className="flex items-center justify-between mb-3">
-                          <div className="flex items-center gap-3">
-                            <div 
-                              className="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white text-lg shadow-lg"
-                              style={{ background: `linear-gradient(135deg, ${colors.gold}, ${colors.primary})` }}
-                            >
-                              2
-                            </div>
-                            <div>
-                              <h3 className="font-bold text-stone-800 text-lg">{t.part2Title}</h3>
-                              <p className="text-xs text-stone-500">{t.part2Desc}</p>
-                            </div>
-                          </div>
-                          <Badge 
-                            className="text-white font-bold px-3 py-1"
-                            style={{ background: colors.gold }}
-                          >
-                            {quizPart2.length} {t.questions}
-                          </Badge>
-                        </div>
-                        
-                        <p className="text-sm text-stone-600 mb-3 flex items-center gap-2">
-                          <BookOpen className="w-4 h-4" style={{ color: colors.gold }} />
-                          {t.part2Topics}
-                        </p>
-                        
-                        <div className="flex flex-wrap gap-2">
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.multipleChoice}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.trueFalse}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.fillBlank}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.imageQuestions}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.matching}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </motion.div>
+                        </motion.div>
+                      )
+                    })}
+                  </div>
 
                   {/* Comprehensive Exam Button */}
                   <motion.div
@@ -1327,20 +1263,19 @@ export default function Home() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.4 }}
-                    className="mb-6 space-y-2"
+                    className="mb-6 space-y-1.5 max-h-56 overflow-y-auto pr-1"
                   >
-                    <div className="flex justify-between items-center p-3 rounded-xl bg-stone-200/50">
-                      <span className="text-stone-600">{t.part1}</span>
-                      <Badge style={{ background: colors.accent }} className="text-white">
-                        {part1Score}/{quizPart1.length}
-                      </Badge>
-                    </div>
-                    <div className="flex justify-between items-center p-3 rounded-xl bg-stone-200/50">
-                      <span className="text-stone-600">{t.part2}</span>
-                      <Badge style={{ background: colors.gold }} className="text-white">
-                        {part2Score}/{quizPart2.length}
-                      </Badge>
-                    </div>
+                    {caseTitles.map((title, i) => (
+                      <div key={i} className="flex justify-between items-center p-2.5 rounded-xl bg-stone-200/50 text-sm">
+                        <span className="text-stone-600 truncate mr-2">{i + 1}. {title}</span>
+                        <Badge
+                          style={{ background: i % 2 === 0 ? colors.accent : colors.gold }}
+                          className="text-white shrink-0"
+                        >
+                          {partScores[i]}/{partLengths[i]}
+                        </Badge>
+                      </div>
+                    ))}
                   </motion.div>
                 )}
 
@@ -1456,7 +1391,7 @@ export default function Home() {
                   className="text-white px-3 py-1 text-xs font-semibold rounded-full shadow-md"
                   style={{ background: `linear-gradient(135deg, ${colors.accent}, ${colors.gold})` }}
                 >
-                  {quizMode === 'all' ? t.modeAll : quizMode === 'part1' ? t.modePart1 : t.modePart2}
+                  {quizMode === 'all' ? t.modeAll : (quizPartIndex >= 0 ? caseTitles[quizPartIndex] : t.modeAll)}
                 </Badge>
               </div>
               
