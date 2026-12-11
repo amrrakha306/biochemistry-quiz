@@ -60,7 +60,7 @@ export const caseTitles: string[] = [
 export const quizPart1: Question[] = [
   {
     id: 'q1',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -72,7 +72,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q2',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'Suggest the suitable biochemical tests to perform: ________',
     questionAr: 'Suggest the suitable biochemical tests to perform: ________',
     type: 'fill-blank',
@@ -84,7 +84,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q3',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'Enumerate the manifestations of diabetes mellitus: ________',
     questionAr: 'Enumerate the manifestations of diabetes mellitus: ________',
     type: 'fill-blank',
@@ -96,7 +96,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q4',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'All of the following regarding type 1 DM are true EXCEPT:',
     questionAr: 'All of the following regarding type 1 DM are true EXCEPT:',
     type: 'multiple-choice',
@@ -108,7 +108,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q5',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'The normal fasting blood glucose level is:',
     questionAr: 'The normal fasting blood glucose level is:',
     type: 'multiple-choice',
@@ -120,7 +120,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q6',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'The only hypoglycemic hormone is:',
     questionAr: 'The only hypoglycemic hormone is:',
     type: 'multiple-choice',
@@ -132,7 +132,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q7',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'List hormones which increase blood glucose level: ________',
     questionAr: 'List hormones which increase blood glucose level: ________',
     type: 'fill-blank',
@@ -144,7 +144,7 @@ export const quizPart1: Question[] = [
   },
   {
     id: 'q8',
-    image: '/questions/case1.jpg',
+    image: '/biochemistry-quiz/questions/case1.jpg',
     question: 'The fasting blood glucose of a diabetic person is:',
     questionAr: 'The fasting blood glucose of a diabetic person is:',
     type: 'multiple-choice',
@@ -160,7 +160,7 @@ export const quizPart1: Question[] = [
 export const quizPart2: Question[] = [
   {
     id: 'q9',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'What is your professional diagnosis? ________',
     questionAr: 'What is your professional diagnosis? ________',
     type: 'fill-blank',
@@ -172,7 +172,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q10',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'What is your advice to the patient? ________',
     questionAr: 'What is your advice to the patient? ________',
     type: 'fill-blank',
@@ -184,7 +184,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q11',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'The insulin level in type 2 DM may be:',
     questionAr: 'The insulin level in type 2 DM may be:',
     type: 'multiple-choice',
@@ -196,7 +196,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q12',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'The renal threshold for glucose is:',
     questionAr: 'The renal threshold for glucose is:',
     type: 'multiple-choice',
@@ -208,7 +208,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q13',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'Which of the following is an acute complication of DM?',
     questionAr: 'Which of the following is an acute complication of DM?',
     type: 'multiple-choice',
@@ -220,7 +220,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q14',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'Enumerate chronic complications of DM: ________',
     questionAr: 'Enumerate chronic complications of DM: ________',
     type: 'fill-blank',
@@ -232,7 +232,7 @@ export const quizPart2: Question[] = [
   },
   {
     id: 'q15',
-    image: '/questions/case2.jpg',
+    image: '/biochemistry-quiz/questions/case2.jpg',
     question: 'Type 2 DM is mainly caused by: ________',
     questionAr: 'Type 2 DM is mainly caused by: ________',
     type: 'fill-blank',
@@ -248,7 +248,7 @@ export const quizPart2: Question[] = [
 export const quizPart3: Question[] = [
   {
     id: 'q16',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'What type of coma did Mahmoud have? ________',
     questionAr: 'What type of coma did Mahmoud have? ________',
     type: 'fill-blank',
@@ -260,7 +260,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q17',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'Enumerate types of diabetic coma: ________',
     questionAr: 'Enumerate types of diabetic coma: ________',
     type: 'fill-blank',
@@ -272,7 +272,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q18',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'Mention symptoms of hypoglycemia: ________',
     questionAr: 'Mention symptoms of hypoglycemia: ________',
     type: 'fill-blank',
@@ -284,7 +284,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q19',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'Which of the following tests is used to monitor blood glucose control over the last 2-3 months?',
     questionAr: 'Which of the following tests is used to monitor blood glucose control over the last 2-3 months?',
     type: 'multiple-choice',
@@ -296,7 +296,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q20',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'Insulin hormone controls metabolism of:',
     questionAr: 'Insulin hormone controls metabolism of:',
     type: 'multiple-choice',
@@ -308,7 +308,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q21',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'Fasting hypoglycemia occurs in response to fasting for:',
     questionAr: 'Fasting hypoglycemia occurs in response to fasting for:',
     type: 'multiple-choice',
@@ -320,7 +320,7 @@ export const quizPart3: Question[] = [
   },
   {
     id: 'q22',
-    image: '/questions/case3.jpg',
+    image: '/biochemistry-quiz/questions/case3.jpg',
     question: 'A plasma glucose of 30 means hypoglycemia if the unit is:',
     questionAr: 'A plasma glucose of 30 means hypoglycemia if the unit is:',
     type: 'multiple-choice',
@@ -336,7 +336,7 @@ export const quizPart3: Question[] = [
 export const quizPart4: Question[] = [
   {
     id: 'q23',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'The ability of the body to utilize a given load of glucose is called: ________',
     questionAr: 'The ability of the body to utilize a given load of glucose is called: ________',
     type: 'fill-blank',
@@ -348,7 +348,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q24',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'How many hours of fasting are needed before OGTT? ________',
     questionAr: 'How many hours of fasting are needed before OGTT? ________',
     type: 'fill-blank',
@@ -360,7 +360,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q25',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'In a normal curve, blood glucose reaches its peak at about:',
     questionAr: 'In a normal curve, blood glucose reaches its peak at about:',
     type: 'multiple-choice',
@@ -372,7 +372,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q26',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'A 2h blood glucose during OGTT diagnostic of DM is:',
     questionAr: 'A 2h blood glucose during OGTT diagnostic of DM is:',
     type: 'multiple-choice',
@@ -384,7 +384,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q27',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'The stage between normal and diabetes is called: ________',
     questionAr: 'The stage between normal and diabetes is called: ________',
     type: 'fill-blank',
@@ -396,7 +396,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q28',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'Mention the criteria for diagnosis of DM: ________',
     questionAr: 'Mention the criteria for diagnosis of DM: ________',
     type: 'fill-blank',
@@ -408,7 +408,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q29',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'Normal 2h post-prandial blood glucose is:',
     questionAr: 'Normal 2h post-prandial blood glucose is:',
     type: 'multiple-choice',
@@ -420,7 +420,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q30',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'Normal HbA1c range is:',
     questionAr: 'Normal HbA1c range is:',
     type: 'multiple-choice',
@@ -432,7 +432,7 @@ export const quizPart4: Question[] = [
   },
   {
     id: 'q31',
-    image: '/questions/case4.jpg',
+    image: '/biochemistry-quiz/questions/case4.jpg',
     question: 'OGTT is a valuable diagnostic aid in:',
     questionAr: 'OGTT is a valuable diagnostic aid in:',
     type: 'multiple-choice',
@@ -448,7 +448,7 @@ export const quizPart4: Question[] = [
 export const quizPart5: Question[] = [
   {
     id: 'q32',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'The results of biochemistry tests may be used in:',
     questionAr: 'The results of biochemistry tests may be used in:',
     type: 'multiple-choice',
@@ -460,7 +460,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q33',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'Core (emergency) biochemical tests include:',
     questionAr: 'Core (emergency) biochemical tests include:',
     type: 'multiple-choice',
@@ -472,7 +472,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q34',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'Among the biological fluids employed in the clinical biochemistry laboratory, the most frequently used for investigations is:',
     questionAr: 'Among the biological fluids employed in the clinical biochemistry laboratory, the most frequently used for investigations is:',
     type: 'multiple-choice',
@@ -484,7 +484,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q35',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'Types of laboratory tests include on-off tests, biochemical profiles, dynamic function tests, screening tests and metabolic work-up tests. OGTT and liver function tests are examples of:',
     questionAr: 'Types of laboratory tests include on-off tests, biochemical profiles, dynamic function tests, screening tests and metabolic work-up tests. OGTT and liver function tests are examples of:',
     type: 'multiple-choice',
@@ -496,7 +496,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q36',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'A plasma glucose of "30" in a known diabetic admitted in coma indicates:',
     questionAr: 'A plasma glucose of "30" in a known diabetic admitted in coma indicates:',
     type: 'multiple-choice',
@@ -508,7 +508,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q37',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'Enumerate the factors that influence collection and storage of specimens: ________',
     questionAr: 'Enumerate the factors that influence collection and storage of specimens: ________',
     type: 'fill-blank',
@@ -520,7 +520,7 @@ export const quizPart5: Question[] = [
   },
   {
     id: 'q38',
-    image: '/questions/case5.jpg',
+    image: '/biochemistry-quiz/questions/case5.jpg',
     question: 'Useful conversions between conventional and SI units for glucose:',
     questionAr: 'Useful conversions between conventional and SI units for glucose:',
     type: 'multiple-choice',
@@ -536,7 +536,7 @@ export const quizPart5: Question[] = [
 export const quizPart6: Question[] = [
   {
     id: 'q39',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -548,7 +548,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q40',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'In this case serum bilirubin shows:',
     questionAr: 'In this case serum bilirubin shows:',
     type: 'multiple-choice',
@@ -560,7 +560,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q41',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Enumerate causes of hepatocellular (hepatic) jaundice: ________',
     questionAr: 'Enumerate causes of hepatocellular (hepatic) jaundice: ________',
     type: 'fill-blank',
@@ -572,7 +572,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q42',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'ALT increases in all the following EXCEPT:',
     questionAr: 'ALT increases in all the following EXCEPT:',
     type: 'multiple-choice',
@@ -584,7 +584,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q43',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Which test assesses the excretory function of the liver?',
     questionAr: 'Which test assesses the excretory function of the liver?',
     type: 'multiple-choice',
@@ -596,7 +596,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q44',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Aminotransferases rise more than 10 times in:',
     questionAr: 'Aminotransferases rise more than 10 times in:',
     type: 'multiple-choice',
@@ -608,7 +608,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q45',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Give the reference ranges of ALT and AST: ________',
     questionAr: 'Give the reference ranges of ALT and AST: ________',
     type: 'fill-blank',
@@ -620,7 +620,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q46',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Which of the following is considered a normal total bilirubin level?',
     questionAr: 'Which of the following is considered a normal total bilirubin level?',
     type: 'multiple-choice',
@@ -632,7 +632,7 @@ export const quizPart6: Question[] = [
   },
   {
     id: 'q47',
-    image: '/questions/case6.jpg',
+    image: '/biochemistry-quiz/questions/case6.jpg',
     question: 'Mild rises of aminotransferases (less than 5 times) are seen in all EXCEPT:',
     questionAr: 'Mild rises of aminotransferases (less than 5 times) are seen in all EXCEPT:',
     type: 'multiple-choice',
@@ -648,7 +648,7 @@ export const quizPart6: Question[] = [
 export const quizPart7: Question[] = [
   {
     id: 'q48',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'What is your professional diagnosis? ________',
     questionAr: 'What is your professional diagnosis? ________',
     type: 'fill-blank',
@@ -660,7 +660,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q49',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'What is your advice to the patient? ________',
     questionAr: 'What is your advice to the patient? ________',
     type: 'fill-blank',
@@ -672,7 +672,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q50',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'Enumerate causes of obstructive jaundice: ________',
     questionAr: 'Enumerate causes of obstructive jaundice: ________',
     type: 'fill-blank',
@@ -684,7 +684,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q51',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'Which tests are used to diagnose biliary obstruction?',
     questionAr: 'Which tests are used to diagnose biliary obstruction?',
     type: 'multiple-choice',
@@ -696,7 +696,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q52',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'All of the following regarding GGT are true EXCEPT:',
     questionAr: 'All of the following regarding GGT are true EXCEPT:',
     type: 'multiple-choice',
@@ -708,7 +708,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q53',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'High ALP with normal GGT indicates:',
     questionAr: 'High ALP with normal GGT indicates:',
     type: 'multiple-choice',
@@ -720,7 +720,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q54',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'The pattern of enzymes in cholestasis is predominant elevation of:',
     questionAr: 'The pattern of enzymes in cholestasis is predominant elevation of:',
     type: 'multiple-choice',
@@ -732,7 +732,7 @@ export const quizPart7: Question[] = [
   },
   {
     id: 'q55',
-    image: '/questions/case7.jpg',
+    image: '/biochemistry-quiz/questions/case7.jpg',
     question: 'Enumerate the characteristic symptoms of obstructive jaundice: ________',
     questionAr: 'Enumerate the characteristic symptoms of obstructive jaundice: ________',
     type: 'fill-blank',
@@ -748,7 +748,7 @@ export const quizPart7: Question[] = [
 export const quizPart8: Question[] = [
   {
     id: 'q56',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -760,7 +760,7 @@ export const quizPart8: Question[] = [
   },
   {
     id: 'q57',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'The direct bilirubin level in this case is:',
     questionAr: 'The direct bilirubin level in this case is:',
     type: 'multiple-choice',
@@ -772,7 +772,7 @@ export const quizPart8: Question[] = [
   },
   {
     id: 'q58',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'Bilirubin is a waste product released during the breakdown of:',
     questionAr: 'Bilirubin is a waste product released during the breakdown of:',
     type: 'multiple-choice',
@@ -784,7 +784,7 @@ export const quizPart8: Question[] = [
   },
   {
     id: 'q59',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'Unconjugated bilirubin is carried in blood bound to:',
     questionAr: 'Unconjugated bilirubin is carried in blood bound to:',
     type: 'multiple-choice',
@@ -796,7 +796,7 @@ export const quizPart8: Question[] = [
   },
   {
     id: 'q60',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'Enumerate causes of hemolytic jaundice: ________',
     questionAr: 'Enumerate causes of hemolytic jaundice: ________',
     type: 'fill-blank',
@@ -808,7 +808,7 @@ export const quizPart8: Question[] = [
   },
   {
     id: 'q61',
-    image: '/questions/case8.jpg',
+    image: '/biochemistry-quiz/questions/case8.jpg',
     question: 'Which is NOT a hepatic cause of jaundice?',
     questionAr: 'Which is NOT a hepatic cause of jaundice?',
     type: 'multiple-choice',
@@ -824,7 +824,7 @@ export const quizPart8: Question[] = [
 export const quizPart9: Question[] = [
   {
     id: 'q62',
-    image: '/questions/case9.jpg',
+    image: '/biochemistry-quiz/questions/case9.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -836,7 +836,7 @@ export const quizPart9: Question[] = [
   },
   {
     id: 'q63',
-    image: '/questions/case9.jpg',
+    image: '/biochemistry-quiz/questions/case9.jpg',
     question: 'Mention two causes: ________',
     questionAr: 'Mention two causes: ________',
     type: 'fill-blank',
@@ -848,7 +848,7 @@ export const quizPart9: Question[] = [
   },
   {
     id: 'q64',
-    image: '/questions/case9.jpg',
+    image: '/biochemistry-quiz/questions/case9.jpg',
     question: 'Its duration in premature infants is about:',
     questionAr: 'Its duration in premature infants is about:',
     type: 'multiple-choice',
@@ -860,7 +860,7 @@ export const quizPart9: Question[] = [
   },
   {
     id: 'q65',
-    image: '/questions/case9.jpg',
+    image: '/biochemistry-quiz/questions/case9.jpg',
     question: 'Normal plasma bilirubin ranges from:',
     questionAr: 'Normal plasma bilirubin ranges from:',
     type: 'multiple-choice',
@@ -872,7 +872,7 @@ export const quizPart9: Question[] = [
   },
   {
     id: 'q66',
-    image: '/questions/case9.jpg',
+    image: '/biochemistry-quiz/questions/case9.jpg',
     question: 'Yellow discoloration of skin and sclera is called: ________',
     questionAr: 'Yellow discoloration of skin and sclera is called: ________',
     type: 'fill-blank',
@@ -888,7 +888,7 @@ export const quizPart9: Question[] = [
 export const quizPart10: Question[] = [
   {
     id: 'q67',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -900,7 +900,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q68',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'A reversed albumin/globulin ratio is characteristic of:',
     questionAr: 'A reversed albumin/globulin ratio is characteristic of:',
     type: 'multiple-choice',
@@ -912,7 +912,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q69',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'Edema in this patient is due to low:',
     questionAr: 'Edema in this patient is due to low:',
     type: 'multiple-choice',
@@ -924,7 +924,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q70',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'The earliest test to detect a defect in hepatic synthetic function is:',
     questionAr: 'The earliest test to detect a defect in hepatic synthetic function is:',
     type: 'multiple-choice',
@@ -936,7 +936,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q71',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'Enumerate causes of decreased serum albumin: ________',
     questionAr: 'Enumerate causes of decreased serum albumin: ________',
     type: 'fill-blank',
@@ -948,7 +948,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q72',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'The tumor marker for hepatocellular carcinoma is:',
     questionAr: 'The tumor marker for hepatocellular carcinoma is:',
     type: 'multiple-choice',
@@ -960,7 +960,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q73',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'Enumerate functions of the liver: ________',
     questionAr: 'Enumerate functions of the liver: ________',
     type: 'fill-blank',
@@ -972,7 +972,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q74',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'High prothrombin time is seen in all EXCEPT:',
     questionAr: 'High prothrombin time is seen in all EXCEPT:',
     type: 'multiple-choice',
@@ -984,7 +984,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q75',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'Prothrombin time (PT) and APTT assess which pathways of coagulation?',
     questionAr: 'Prothrombin time (PT) and APTT assess which pathways of coagulation?',
     type: 'multiple-choice',
@@ -996,7 +996,7 @@ export const quizPart10: Question[] = [
   },
   {
     id: 'q76',
-    image: '/questions/case10.jpg',
+    image: '/biochemistry-quiz/questions/case10.jpg',
     question: 'True or false: immunoglobulins are synthesized in the liver.',
     questionAr: 'True or false: immunoglobulins are synthesized in the liver.',
     type: 'true-false',
@@ -1012,7 +1012,7 @@ export const quizPart10: Question[] = [
 export const quizPart11: Question[] = [
   {
     id: 'q77',
-    image: '/questions/case11.jpg',
+    image: '/biochemistry-quiz/questions/case11.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -1024,7 +1024,7 @@ export const quizPart11: Question[] = [
   },
   {
     id: 'q78',
-    image: '/questions/case11.jpg',
+    image: '/biochemistry-quiz/questions/case11.jpg',
     question: 'Enumerate causes of fatty liver: ________',
     questionAr: 'Enumerate causes of fatty liver: ________',
     type: 'fill-blank',
@@ -1036,7 +1036,7 @@ export const quizPart11: Question[] = [
   },
   {
     id: 'q79',
-    image: '/questions/case11.jpg',
+    image: '/biochemistry-quiz/questions/case11.jpg',
     question: 'Enumerate lipotropic factors: ________',
     questionAr: 'Enumerate lipotropic factors: ________',
     type: 'fill-blank',
@@ -1048,7 +1048,7 @@ export const quizPart11: Question[] = [
   },
   {
     id: 'q80',
-    image: '/questions/case11.jpg',
+    image: '/biochemistry-quiz/questions/case11.jpg',
     question: 'What is your advice? ________',
     questionAr: 'What is your advice? ________',
     type: 'fill-blank',
@@ -1060,7 +1060,7 @@ export const quizPart11: Question[] = [
   },
   {
     id: 'q81',
-    image: '/questions/case11.jpg',
+    image: '/biochemistry-quiz/questions/case11.jpg',
     question: 'What are the stages of liver damage? ________',
     questionAr: 'What are the stages of liver damage? ________',
     type: 'fill-blank',
@@ -1076,7 +1076,7 @@ export const quizPart11: Question[] = [
 export const quizPart12: Question[] = [
   {
     id: 'q82',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'Mention the clinical applications of LFTs: ________',
     questionAr: 'Mention the clinical applications of LFTs: ________',
     type: 'fill-blank',
@@ -1088,7 +1088,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q83',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'Classify the liver function tests: ________',
     questionAr: 'Classify the liver function tests: ________',
     type: 'fill-blank',
@@ -1100,7 +1100,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q84',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'All of the following are tests used to assess the synthetic function of the liver EXCEPT:',
     questionAr: 'All of the following are tests used to assess the synthetic function of the liver EXCEPT:',
     type: 'multiple-choice',
@@ -1112,7 +1112,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q85',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'One of the following tests is used to assess the integrity of liver cells:',
     questionAr: 'One of the following tests is used to assess the integrity of liver cells:',
     type: 'multiple-choice',
@@ -1124,7 +1124,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q86',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'Serum alkaline phosphatase elevation may indicate:',
     questionAr: 'Serum alkaline phosphatase elevation may indicate:',
     type: 'multiple-choice',
@@ -1136,7 +1136,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q87',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'The following blood tests can be used for diagnosing biliary obstruction:',
     questionAr: 'The following blood tests can be used for diagnosing biliary obstruction:',
     type: 'multiple-choice',
@@ -1148,7 +1148,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q88',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'In this panel the predominant rise is in ALT and AST with a normal GGT. This pattern is:',
     questionAr: 'In this panel the predominant rise is in ALT and AST with a normal GGT. This pattern is:',
     type: 'multiple-choice',
@@ -1160,7 +1160,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q89',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'True or false: SGPT is elevated in viral infections of the liver.',
     questionAr: 'True or false: SGPT is elevated in viral infections of the liver.',
     type: 'true-false',
@@ -1172,7 +1172,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q90',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'True or false: SGOT elevation is a specific indicator of liver injury.',
     questionAr: 'True or false: SGOT elevation is a specific indicator of liver injury.',
     type: 'true-false',
@@ -1184,7 +1184,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q91',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'In which organs is glycogen mainly stored?',
     questionAr: 'In which organs is glycogen mainly stored?',
     type: 'multiple-choice',
@@ -1196,7 +1196,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q92',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'Synthesis of glucose from non-carbohydrate sources is known as:',
     questionAr: 'Synthesis of glucose from non-carbohydrate sources is known as:',
     type: 'multiple-choice',
@@ -1208,7 +1208,7 @@ export const quizPart12: Question[] = [
   },
   {
     id: 'q93',
-    image: '/questions/case12.jpg',
+    image: '/biochemistry-quiz/questions/case12.jpg',
     question: 'The liver can store which of the following?',
     questionAr: 'The liver can store which of the following?',
     type: 'multiple-choice',
@@ -1224,7 +1224,7 @@ export const quizPart12: Question[] = [
 export const quizPart13: Question[] = [
   {
     id: 'q94',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Enumerate the functions of plasma proteins: ________',
     questionAr: 'Enumerate the functions of plasma proteins: ________',
     type: 'fill-blank',
@@ -1236,7 +1236,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q95',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Transferrin, ceruloplasmin, lipoproteins, haptoglobin and thyroxine-binding globulin transport, respectively:',
     questionAr: 'Transferrin, ceruloplasmin, lipoproteins, haptoglobin and thyroxine-binding globulin transport, respectively:',
     type: 'multiple-choice',
@@ -1248,7 +1248,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q96',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'The total protein content of normal plasma is:',
     questionAr: 'The total protein content of normal plasma is:',
     type: 'multiple-choice',
@@ -1260,7 +1260,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q97',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Almost all plasma proteins are synthesized in the liver EXCEPT:',
     questionAr: 'Almost all plasma proteins are synthesized in the liver EXCEPT:',
     type: 'multiple-choice',
@@ -1272,7 +1272,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q98',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Conjugated (direct) bilirubin secreted in the bile is converted in the intestine to:',
     questionAr: 'Conjugated (direct) bilirubin secreted in the bile is converted in the intestine to:',
     type: 'multiple-choice',
@@ -1284,7 +1284,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q99',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'In biliary obstruction the stool becomes pale because:',
     questionAr: 'In biliary obstruction the stool becomes pale because:',
     type: 'multiple-choice',
@@ -1296,7 +1296,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q100',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Bile acids and bile salts are formed in the liver from:',
     questionAr: 'Bile acids and bile salts are formed in the liver from:',
     type: 'multiple-choice',
@@ -1308,7 +1308,7 @@ export const quizPart13: Question[] = [
   },
   {
     id: 'q101',
-    image: '/questions/case13.jpg',
+    image: '/biochemistry-quiz/questions/case13.jpg',
     question: 'Which plasma protein is the most important in regulating colloidal osmotic pressure?',
     questionAr: 'Which plasma protein is the most important in regulating colloidal osmotic pressure?',
     type: 'multiple-choice',
@@ -1324,7 +1324,7 @@ export const quizPart13: Question[] = [
 export const quizPart14: Question[] = [
   {
     id: 'q102',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -1336,7 +1336,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q103',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'Mention causes of nephrotic syndrome: ________',
     questionAr: 'Mention causes of nephrotic syndrome: ________',
     type: 'fill-blank',
@@ -1348,7 +1348,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q104',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'What are the clinical findings?: ________',
     questionAr: 'What are the clinical findings?: ________',
     type: 'fill-blank',
@@ -1360,7 +1360,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q105',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'Proteinuria is the presence of ...... in urine:',
     questionAr: 'Proteinuria is the presence of ...... in urine:',
     type: 'multiple-choice',
@@ -1372,7 +1372,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q106',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'Normal urine protein level is:',
     questionAr: 'Normal urine protein level is:',
     type: 'multiple-choice',
@@ -1384,7 +1384,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q107',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'Microalbuminuria means urine albumin of:',
     questionAr: 'Microalbuminuria means urine albumin of:',
     type: 'multiple-choice',
@@ -1396,7 +1396,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q108',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'The filtration process takes place in the:',
     questionAr: 'The filtration process takes place in the:',
     type: 'multiple-choice',
@@ -1408,7 +1408,7 @@ export const quizPart14: Question[] = [
   },
   {
     id: 'q109',
-    image: '/questions/case14.jpg',
+    image: '/biochemistry-quiz/questions/case14.jpg',
     question: 'The level of urinary protein in frank proteinuria is:',
     questionAr: 'The level of urinary protein in frank proteinuria is:',
     type: 'multiple-choice',
@@ -1424,7 +1424,7 @@ export const quizPart14: Question[] = [
 export const quizPart15: Question[] = [
   {
     id: 'q110',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'Based on the lab investigations and patient condition, what is your professional diagnosis? ________',
     questionAr: 'Based on the lab investigations and patient condition, what is your professional diagnosis? ________',
     type: 'fill-blank',
@@ -1436,7 +1436,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q111',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'List causes of acute renal failure: ________',
     questionAr: 'List causes of acute renal failure: ________',
     type: 'fill-blank',
@@ -1448,7 +1448,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q112',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: '150 ml urine in 24 hours is called:',
     questionAr: '150 ml urine in 24 hours is called:',
     type: 'multiple-choice',
@@ -1460,7 +1460,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q113',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'Anuria occurs in:',
     questionAr: 'Anuria occurs in:',
     type: 'multiple-choice',
@@ -1472,7 +1472,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q114',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'Enumerate causes of increased serum creatinine: ________',
     questionAr: 'Enumerate causes of increased serum creatinine: ________',
     type: 'fill-blank',
@@ -1484,7 +1484,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q115',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'Polydipsia means:',
     questionAr: 'Polydipsia means:',
     type: 'multiple-choice',
@@ -1496,7 +1496,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q116',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'Why is her creatinine (9.5 mg/dl) so high? ________',
     questionAr: 'Why is her creatinine (9.5 mg/dl) so high? ________',
     type: 'fill-blank',
@@ -1508,7 +1508,7 @@ export const quizPart15: Question[] = [
   },
   {
     id: 'q117',
-    image: '/questions/case15.jpg',
+    image: '/biochemistry-quiz/questions/case15.jpg',
     question: 'The raised urea (45.7 mg/dl) here is best explained by:',
     questionAr: 'The raised urea (45.7 mg/dl) here is best explained by:',
     type: 'multiple-choice',
@@ -1524,7 +1524,7 @@ export const quizPart15: Question[] = [
 export const quizPart16: Question[] = [
   {
     id: 'q118',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -1536,7 +1536,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q119',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Mention causes of chronic renal failure: ________',
     questionAr: 'Mention causes of chronic renal failure: ________',
     type: 'fill-blank',
@@ -1548,7 +1548,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q120',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Enumerate functions of the kidney: ________',
     questionAr: 'Enumerate functions of the kidney: ________',
     type: 'fill-blank',
@@ -1560,7 +1560,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q121',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Renal function tests include all the following EXCEPT:',
     questionAr: 'Renal function tests include all the following EXCEPT:',
     type: 'multiple-choice',
@@ -1572,7 +1572,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q122',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Enumerate kidney function tests: ________',
     questionAr: 'Enumerate kidney function tests: ________',
     type: 'fill-blank',
@@ -1584,7 +1584,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q123',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'The best overall indicator of glomerular function is:',
     questionAr: 'The best overall indicator of glomerular function is:',
     type: 'multiple-choice',
@@ -1596,7 +1596,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q124',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'A warning sign of kidney disease is GFR lower than:',
     questionAr: 'A warning sign of kidney disease is GFR lower than:',
     type: 'multiple-choice',
@@ -1608,7 +1608,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q125',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Mention causes of decreased serum creatinine: ________',
     questionAr: 'Mention causes of decreased serum creatinine: ________',
     type: 'fill-blank',
@@ -1620,7 +1620,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q126',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'The reabsorption process takes place in the:',
     questionAr: 'The reabsorption process takes place in the:',
     type: 'multiple-choice',
@@ -1632,7 +1632,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q127',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Normal creatinine clearance for an adult male is:',
     questionAr: 'Normal creatinine clearance for an adult male is:',
     type: 'multiple-choice',
@@ -1644,7 +1644,7 @@ export const quizPart16: Question[] = [
   },
   {
     id: 'q128',
-    image: '/questions/case16.jpg',
+    image: '/biochemistry-quiz/questions/case16.jpg',
     question: 'Serum creatinine does not increase above normal until GFR falls below:',
     questionAr: 'Serum creatinine does not increase above normal until GFR falls below:',
     type: 'multiple-choice',
@@ -1660,7 +1660,7 @@ export const quizPart16: Question[] = [
 export const quizPart17: Question[] = [
   {
     id: 'q129',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -1672,7 +1672,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q130',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Hyperuricemia occurs due to:',
     questionAr: 'Hyperuricemia occurs due to:',
     type: 'multiple-choice',
@@ -1684,7 +1684,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q131',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Uric acid is the end product of the metabolism of:',
     questionAr: 'Uric acid is the end product of the metabolism of:',
     type: 'multiple-choice',
@@ -1696,7 +1696,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q132',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Give normal serum uric acid levels: ________',
     questionAr: 'Give normal serum uric acid levels: ________',
     type: 'fill-blank',
@@ -1708,7 +1708,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q133',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Normal serum uric acid is about:',
     questionAr: 'Normal serum uric acid is about:',
     type: 'multiple-choice',
@@ -1720,7 +1720,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q134',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'What diet advice do you give? ________',
     questionAr: 'What diet advice do you give? ________',
     type: 'fill-blank',
@@ -1732,7 +1732,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q135',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Urate deposits in soft tissues are called: ________',
     questionAr: 'Urate deposits in soft tissues are called: ________',
     type: 'fill-blank',
@@ -1744,7 +1744,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q136',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Enumerate causes of hyperuricemia: ________',
     questionAr: 'Enumerate causes of hyperuricemia: ________',
     type: 'fill-blank',
@@ -1756,7 +1756,7 @@ export const quizPart17: Question[] = [
   },
   {
     id: 'q137',
-    image: '/questions/case17.jpg',
+    image: '/biochemistry-quiz/questions/case17.jpg',
     question: 'Serum uric acid is not used as a primary test of kidney function because:',
     questionAr: 'Serum uric acid is not used as a primary test of kidney function because:',
     type: 'multiple-choice',
@@ -1772,7 +1772,7 @@ export const quizPart17: Question[] = [
 export const quizPart18: Question[] = [
   {
     id: 'q138',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -1784,7 +1784,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q139',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'Enumerate types of kidney stones: ________',
     questionAr: 'Enumerate types of kidney stones: ________',
     type: 'fill-blank',
@@ -1796,7 +1796,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q140',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'The most common type is:',
     questionAr: 'The most common type is:',
     type: 'multiple-choice',
@@ -1808,7 +1808,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q141',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'What is the advice for calcium oxalate stones? ________',
     questionAr: 'What is the advice for calcium oxalate stones? ________',
     type: 'fill-blank',
@@ -1820,7 +1820,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q142',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'Enumerate causes of kidney stones related to diet: ________',
     questionAr: 'Enumerate causes of kidney stones related to diet: ________',
     type: 'fill-blank',
@@ -1832,7 +1832,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q143',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'Triple phosphate crystals are usually associated with:',
     questionAr: 'Triple phosphate crystals are usually associated with:',
     type: 'multiple-choice',
@@ -1844,7 +1844,7 @@ export const quizPart18: Question[] = [
   },
   {
     id: 'q144',
-    image: '/questions/case18.jpg',
+    image: '/biochemistry-quiz/questions/case18.jpg',
     question: 'Uric acid crystals in urine are found in:',
     questionAr: 'Uric acid crystals in urine are found in:',
     type: 'multiple-choice',
@@ -1860,7 +1860,7 @@ export const quizPart18: Question[] = [
 export const quizPart19: Question[] = [
   {
     id: 'q145',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Fruity odor of urine indicates:',
     questionAr: 'Fruity odor of urine indicates:',
     type: 'multiple-choice',
@@ -1872,7 +1872,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q146',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Normal urine pH is about:',
     questionAr: 'Normal urine pH is about:',
     type: 'multiple-choice',
@@ -1884,7 +1884,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q147',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Ketones on dipstick are significant in:',
     questionAr: 'Ketones on dipstick are significant in:',
     type: 'multiple-choice',
@@ -1896,7 +1896,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q148',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Leukocyte esterase on dipstick indicates:',
     questionAr: 'Leukocyte esterase on dipstick indicates:',
     type: 'multiple-choice',
@@ -1908,7 +1908,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q149',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'The presence of blood in urine is called:',
     questionAr: 'The presence of blood in urine is called:',
     type: 'multiple-choice',
@@ -1920,7 +1920,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q150',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Which urine specimen is preferred for culture and sensitivity? ________',
     questionAr: 'Which urine specimen is preferred for culture and sensitivity? ________',
     type: 'fill-blank',
@@ -1932,7 +1932,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q151',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'In 24-hour urine collection, the first morning urine is: ________',
     questionAr: 'In 24-hour urine collection, the first morning urine is: ________',
     type: 'fill-blank',
@@ -1944,7 +1944,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q152',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Urea is decreased in:',
     questionAr: 'Urea is decreased in:',
     type: 'multiple-choice',
@@ -1956,7 +1956,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q153',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'Enumerate abnormal urine colors and their causes: ________',
     questionAr: 'Enumerate abnormal urine colors and their causes: ________',
     type: 'fill-blank',
@@ -1968,7 +1968,7 @@ export const quizPart19: Question[] = [
   },
   {
     id: 'q154',
-    image: '/questions/case19.jpg',
+    image: '/biochemistry-quiz/questions/case19.jpg',
     question: 'If a urine sample cannot be delivered to the lab within an hour, it should be:',
     questionAr: 'If a urine sample cannot be delivered to the lab within an hour, it should be:',
     type: 'multiple-choice',
@@ -1984,7 +1984,7 @@ export const quizPart19: Question[] = [
 export const quizPart20: Question[] = [
   {
     id: 'q155',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Enumerate the types of urine samples that can be collected: ________',
     questionAr: 'Enumerate the types of urine samples that can be collected: ________',
     type: 'fill-blank',
@@ -1996,7 +1996,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q156',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Urine analysis (the most easily performed test for evaluation of renal functions) is divided into:',
     questionAr: 'Urine analysis (the most easily performed test for evaluation of renal functions) is divided into:',
     type: 'multiple-choice',
@@ -2008,7 +2008,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q157',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'The composition of urine is:',
     questionAr: 'The composition of urine is:',
     type: 'multiple-choice',
@@ -2020,7 +2020,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q158',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'What are the NPN (non-protein nitrogenous) compounds?',
     questionAr: 'What are the NPN (non-protein nitrogenous) compounds?',
     type: 'multiple-choice',
@@ -2032,7 +2032,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q159',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Urine formation involves three processes. Filtration, selective reabsorption and secretion are done by, respectively:',
     questionAr: 'Urine formation involves three processes. Filtration, selective reabsorption and secretion are done by, respectively:',
     type: 'multiple-choice',
@@ -2044,7 +2044,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q160',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Plenty of pus cells in urine means:',
     questionAr: 'Plenty of pus cells in urine means:',
     type: 'multiple-choice',
@@ -2056,7 +2056,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q161',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Casts in urine indicate:',
     questionAr: 'Casts in urine indicate:',
     type: 'multiple-choice',
@@ -2068,7 +2068,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q162',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Bilirubin appears in urine (bilirubinuria) when:',
     questionAr: 'Bilirubin appears in urine (bilirubinuria) when:',
     type: 'multiple-choice',
@@ -2080,7 +2080,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q163',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'The glucose dipstick:',
     questionAr: 'The glucose dipstick:',
     type: 'multiple-choice',
@@ -2092,7 +2092,7 @@ export const quizPart20: Question[] = [
   },
   {
     id: 'q164',
-    image: '/questions/case20.jpg',
+    image: '/biochemistry-quiz/questions/case20.jpg',
     question: 'Normal urine volume is 1-2.5 L/day. Oliguria, anuria and polyuria are, respectively:',
     questionAr: 'Normal urine volume is 1-2.5 L/day. Oliguria, anuria and polyuria are, respectively:',
     type: 'multiple-choice',
@@ -2108,7 +2108,7 @@ export const quizPart20: Question[] = [
 export const quizPart21: Question[] = [
   {
     id: 'q165',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Blood markers of renal function (routine blood analysis) include:',
     questionAr: 'Blood markers of renal function (routine blood analysis) include:',
     type: 'multiple-choice',
@@ -2120,7 +2120,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q166',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Mention normal blood urea and define azotemia. ________',
     questionAr: 'Mention normal blood urea and define azotemia. ________',
     type: 'fill-blank',
@@ -2132,7 +2132,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q167',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Enumerate the causes of azotemia (increased blood urea): ________',
     questionAr: 'Enumerate the causes of azotemia (increased blood urea): ________',
     type: 'fill-blank',
@@ -2144,7 +2144,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q168',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Serum urea is decreased in:',
     questionAr: 'Serum urea is decreased in:',
     type: 'multiple-choice',
@@ -2156,7 +2156,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q169',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'A post-renal cause that increases serum urea is:',
     questionAr: 'A post-renal cause that increases serum urea is:',
     type: 'multiple-choice',
@@ -2168,7 +2168,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q170',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Why is plasma creatinine preferred over urea as a renal function test? ________',
     questionAr: 'Why is plasma creatinine preferred over urea as a renal function test? ________',
     type: 'fill-blank',
@@ -2180,7 +2180,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q171',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'According to the National Kidney Foundation, the serum creatinine indicating a kidney problem in males is:',
     questionAr: 'According to the National Kidney Foundation, the serum creatinine indicating a kidney problem in males is:',
     type: 'multiple-choice',
@@ -2192,7 +2192,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q172',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Define creatinine clearance and mention the normal values. ________',
     questionAr: 'Define creatinine clearance and mention the normal values. ________',
     type: 'fill-blank',
@@ -2204,7 +2204,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q173',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Glomerular function tests include:',
     questionAr: 'Glomerular function tests include:',
     type: 'multiple-choice',
@@ -2216,7 +2216,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q174',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'True or false: the most commonly used endogenous marker for assessment of glomerular function is creatinine.',
     questionAr: 'True or false: the most commonly used endogenous marker for assessment of glomerular function is creatinine.',
     type: 'true-false',
@@ -2228,7 +2228,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q175',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'True or false: measurement of serum urea is used to assay the tubular function of the kidney.',
     questionAr: 'True or false: measurement of serum urea is used to assay the tubular function of the kidney.',
     type: 'true-false',
@@ -2240,7 +2240,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q176',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'True or false: acute renal failure is diagnosed when serum creatinine increases by 0.5 mg/dL or more within 2 weeks or less.',
     questionAr: 'True or false: acute renal failure is diagnosed when serum creatinine increases by 0.5 mg/dL or more within 2 weeks or less.',
     type: 'true-false',
@@ -2252,7 +2252,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q177',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'True or false: in chronic kidney disease sodium is decreased and potassium is increased; phosphate is decreased. ________',
     questionAr: 'True or false: in chronic kidney disease sodium is decreased and potassium is increased; phosphate is decreased. ________',
     type: 'fill-blank',
@@ -2264,7 +2264,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q178',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Classify tumor markers according to their biochemical properties and functionality: ________',
     questionAr: 'Classify tumor markers according to their biochemical properties and functionality: ________',
     type: 'fill-blank',
@@ -2276,7 +2276,7 @@ export const quizPart21: Question[] = [
   },
   {
     id: 'q179',
-    image: '/questions/case21.jpg',
+    image: '/biochemistry-quiz/questions/case21.jpg',
     question: 'Give one tumor marker of hepatocellular carcinoma. ________',
     questionAr: 'Give one tumor marker of hepatocellular carcinoma. ________',
     type: 'fill-blank',
@@ -2292,7 +2292,7 @@ export const quizPart21: Question[] = [
 export const quizPart22: Question[] = [
   {
     id: 'q180',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'What is your provisional diagnosis? ________',
     questionAr: 'What is your provisional diagnosis? ________',
     type: 'fill-blank',
@@ -2304,7 +2304,7 @@ export const quizPart22: Question[] = [
   },
   {
     id: 'q181',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'What foods should be avoided in this condition? ________',
     questionAr: 'What foods should be avoided in this condition? ________',
     type: 'fill-blank',
@@ -2316,7 +2316,7 @@ export const quizPart22: Question[] = [
   },
   {
     id: 'q182',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'In the lecture\'s classification of IEM of carbohydrate metabolism, lactose intolerance (lactase deficiency) is listed as:',
     questionAr: 'In the lecture\'s classification of IEM of carbohydrate metabolism, lactose intolerance (lactase deficiency) is listed as:',
     type: 'multiple-choice',
@@ -2328,7 +2328,7 @@ export const quizPart22: Question[] = [
   },
   {
     id: 'q183',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'Inborn errors of carbohydrate metabolism include all of the following EXCEPT:',
     questionAr: 'Inborn errors of carbohydrate metabolism include all of the following EXCEPT:',
     type: 'multiple-choice',
@@ -2340,7 +2340,7 @@ export const quizPart22: Question[] = [
   },
   {
     id: 'q184',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'Enumerate inborn errors of carbohydrate metabolism: ________',
     questionAr: 'Enumerate inborn errors of carbohydrate metabolism: ________',
     type: 'fill-blank',
@@ -2352,7 +2352,7 @@ export const quizPart22: Question[] = [
   },
   {
     id: 'q185',
-    image: '/questions/case22.jpg',
+    image: '/biochemistry-quiz/questions/case22.jpg',
     question: 'Enumerate inborn errors of amino acid metabolism: ________',
     questionAr: 'Enumerate inborn errors of amino acid metabolism: ________',
     type: 'fill-blank',
@@ -2368,7 +2368,7 @@ export const quizPart22: Question[] = [
 export const quizPart23: Question[] = [
   {
     id: 'q186',
-    image: '/questions/case23.jpg',
+    image: '/biochemistry-quiz/questions/case23.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2380,7 +2380,7 @@ export const quizPart23: Question[] = [
   },
   {
     id: 'q187',
-    image: '/questions/case23.jpg',
+    image: '/biochemistry-quiz/questions/case23.jpg',
     question: 'The deficient enzyme is:',
     questionAr: 'The deficient enzyme is:',
     type: 'multiple-choice',
@@ -2392,7 +2392,7 @@ export const quizPart23: Question[] = [
   },
   {
     id: 'q188',
-    image: '/questions/case23.jpg',
+    image: '/biochemistry-quiz/questions/case23.jpg',
     question: 'Mention its features: ________',
     questionAr: 'Mention its features: ________',
     type: 'fill-blank',
@@ -2404,7 +2404,7 @@ export const quizPart23: Question[] = [
   },
   {
     id: 'q189',
-    image: '/questions/case23.jpg',
+    image: '/biochemistry-quiz/questions/case23.jpg',
     question: 'Pyruvate kinase deficiency causes:',
     questionAr: 'Pyruvate kinase deficiency causes:',
     type: 'multiple-choice',
@@ -2416,7 +2416,7 @@ export const quizPart23: Question[] = [
   },
   {
     id: 'q190',
-    image: '/questions/case23.jpg',
+    image: '/biochemistry-quiz/questions/case23.jpg',
     question: 'Glycogen storage diseases are:',
     questionAr: 'Glycogen storage diseases are:',
     type: 'multiple-choice',
@@ -2432,7 +2432,7 @@ export const quizPart23: Question[] = [
 export const quizPart24: Question[] = [
   {
     id: 'q191',
-    image: '/questions/case24.jpg',
+    image: '/biochemistry-quiz/questions/case24.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2444,7 +2444,7 @@ export const quizPart24: Question[] = [
   },
   {
     id: 'q192',
-    image: '/questions/case24.jpg',
+    image: '/biochemistry-quiz/questions/case24.jpg',
     question: 'The deficient enzyme is:',
     questionAr: 'The deficient enzyme is:',
     type: 'multiple-choice',
@@ -2456,7 +2456,7 @@ export const quizPart24: Question[] = [
   },
   {
     id: 'q193',
-    image: '/questions/case24.jpg',
+    image: '/biochemistry-quiz/questions/case24.jpg',
     question: 'When is newborn screening for PKU done? ________',
     questionAr: 'When is newborn screening for PKU done? ________',
     type: 'fill-blank',
@@ -2468,7 +2468,7 @@ export const quizPart24: Question[] = [
   },
   {
     id: 'q194',
-    image: '/questions/case24.jpg',
+    image: '/biochemistry-quiz/questions/case24.jpg',
     question: 'What is the treatment? ________',
     questionAr: 'What is the treatment? ________',
     type: 'fill-blank',
@@ -2480,7 +2480,7 @@ export const quizPart24: Question[] = [
   },
   {
     id: 'q195',
-    image: '/questions/case24.jpg',
+    image: '/biochemistry-quiz/questions/case24.jpg',
     question: 'Mention the CNS symptoms of PKU: ________',
     questionAr: 'Mention the CNS symptoms of PKU: ________',
     type: 'fill-blank',
@@ -2496,7 +2496,7 @@ export const quizPart24: Question[] = [
 export const quizPart25: Question[] = [
   {
     id: 'q196',
-    image: '/questions/case25.jpg',
+    image: '/biochemistry-quiz/questions/case25.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2508,7 +2508,7 @@ export const quizPart25: Question[] = [
   },
   {
     id: 'q197',
-    image: '/questions/case25.jpg',
+    image: '/biochemistry-quiz/questions/case25.jpg',
     question: 'The deficient enzyme is:',
     questionAr: 'The deficient enzyme is:',
     type: 'multiple-choice',
@@ -2520,7 +2520,7 @@ export const quizPart25: Question[] = [
   },
   {
     id: 'q198',
-    image: '/questions/case25.jpg',
+    image: '/biochemistry-quiz/questions/case25.jpg',
     question: 'Alkaptonuria is due to deficiency of:',
     questionAr: 'Alkaptonuria is due to deficiency of:',
     type: 'multiple-choice',
@@ -2532,7 +2532,7 @@ export const quizPart25: Question[] = [
   },
   {
     id: 'q199',
-    image: '/questions/case25.jpg',
+    image: '/biochemistry-quiz/questions/case25.jpg',
     question: 'Mention modes of inheritance in IEM: ________',
     questionAr: 'Mention modes of inheritance in IEM: ________',
     type: 'fill-blank',
@@ -2544,7 +2544,7 @@ export const quizPart25: Question[] = [
   },
   {
     id: 'q200',
-    image: '/questions/case25.jpg',
+    image: '/biochemistry-quiz/questions/case25.jpg',
     question: 'Outline the management of IEM: ________',
     questionAr: 'Outline the management of IEM: ________',
     type: 'fill-blank',
@@ -2560,7 +2560,7 @@ export const quizPart25: Question[] = [
 export const quizPart26: Question[] = [
   {
     id: 'q201',
-    image: '/questions/case26.jpg',
+    image: '/biochemistry-quiz/questions/case26.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2572,7 +2572,7 @@ export const quizPart26: Question[] = [
   },
   {
     id: 'q202',
-    image: '/questions/case26.jpg',
+    image: '/biochemistry-quiz/questions/case26.jpg',
     question: 'Normal serum ammonia level is:',
     questionAr: 'Normal serum ammonia level is:',
     type: 'multiple-choice',
@@ -2584,7 +2584,7 @@ export const quizPart26: Question[] = [
   },
   {
     id: 'q203',
-    image: '/questions/case26.jpg',
+    image: '/biochemistry-quiz/questions/case26.jpg',
     question: 'Mention symptoms: ________',
     questionAr: 'Mention symptoms: ________',
     type: 'fill-blank',
@@ -2596,7 +2596,7 @@ export const quizPart26: Question[] = [
   },
   {
     id: 'q204',
-    image: '/questions/case26.jpg',
+    image: '/biochemistry-quiz/questions/case26.jpg',
     question: 'What is the treatment?: ________',
     questionAr: 'What is the treatment?: ________',
     type: 'fill-blank',
@@ -2608,7 +2608,7 @@ export const quizPart26: Question[] = [
   },
   {
     id: 'q205',
-    image: '/questions/case26.jpg',
+    image: '/biochemistry-quiz/questions/case26.jpg',
     question: 'Give an example of a disorder of lipid (lipoprotein) metabolism. ________',
     questionAr: 'Give an example of a disorder of lipid (lipoprotein) metabolism. ________',
     type: 'fill-blank',
@@ -2624,7 +2624,7 @@ export const quizPart26: Question[] = [
 export const quizPart27: Question[] = [
   {
     id: 'q206',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'Define metabolism and the role of enzymes in it. ________',
     questionAr: 'Define metabolism and the role of enzymes in it. ________',
     type: 'fill-blank',
@@ -2636,7 +2636,7 @@ export const quizPart27: Question[] = [
   },
   {
     id: 'q207',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'Enumerate the common mechanisms of disease (pathogenesis) of IEM: ________',
     questionAr: 'Enumerate the common mechanisms of disease (pathogenesis) of IEM: ________',
     type: 'fill-blank',
@@ -2648,7 +2648,7 @@ export const quizPart27: Question[] = [
   },
   {
     id: 'q208',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'Enumerate the clinical presentations of IEM: ________',
     questionAr: 'Enumerate the clinical presentations of IEM: ________',
     type: 'fill-blank',
@@ -2660,7 +2660,7 @@ export const quizPart27: Question[] = [
   },
   {
     id: 'q209',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'Enumerate important findings on clinical examination of a suspected IEM patient: ________',
     questionAr: 'Enumerate important findings on clinical examination of a suspected IEM patient: ________',
     type: 'fill-blank',
@@ -2672,7 +2672,7 @@ export const quizPart27: Question[] = [
   },
   {
     id: 'q210',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'Enumerate the work-up for IEM: ________',
     questionAr: 'Enumerate the work-up for IEM: ________',
     type: 'fill-blank',
@@ -2684,7 +2684,7 @@ export const quizPart27: Question[] = [
   },
   {
     id: 'q211',
-    image: '/questions/case27.jpg',
+    image: '/biochemistry-quiz/questions/case27.jpg',
     question: 'The modes of inheritance of IEM are:',
     questionAr: 'The modes of inheritance of IEM are:',
     type: 'multiple-choice',
@@ -2700,7 +2700,7 @@ export const quizPart27: Question[] = [
 export const quizPart28: Question[] = [
   {
     id: 'q212',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'What is your probable diagnosis? ________',
     questionAr: 'What is your probable diagnosis? ________',
     type: 'fill-blank',
@@ -2712,7 +2712,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q213',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Suggest the biochemical investigations to confirm your diagnosis: ________',
     questionAr: 'Suggest the biochemical investigations to confirm your diagnosis: ________',
     type: 'fill-blank',
@@ -2724,7 +2724,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q214',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Graves\' disease is what type of disorder? ________',
     questionAr: 'Graves\' disease is what type of disorder? ________',
     type: 'fill-blank',
@@ -2736,7 +2736,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q215',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'The most common cause of hyperthyroidism is:',
     questionAr: 'The most common cause of hyperthyroidism is:',
     type: 'multiple-choice',
@@ -2748,7 +2748,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q216',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Enumerate the other causes of hyperthyroidism (with gland hyperfunction): ________',
     questionAr: 'Enumerate the other causes of hyperthyroidism (with gland hyperfunction): ________',
     type: 'fill-blank',
@@ -2760,7 +2760,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q217',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Mention causes of thyrotoxicosis without hyperthyroidism: ________',
     questionAr: 'Mention causes of thyrotoxicosis without hyperthyroidism: ________',
     type: 'fill-blank',
@@ -2772,7 +2772,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q218',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Free T3 and T4 are:',
     questionAr: 'Free T3 and T4 are:',
     type: 'multiple-choice',
@@ -2784,7 +2784,7 @@ export const quizPart28: Question[] = [
   },
   {
     id: 'q219',
-    image: '/questions/case28.jpg',
+    image: '/biochemistry-quiz/questions/case28.jpg',
     question: 'Enumerate the manifestations of thyrotoxicosis by system: ________',
     questionAr: 'Enumerate the manifestations of thyrotoxicosis by system: ________',
     type: 'fill-blank',
@@ -2800,7 +2800,7 @@ export const quizPart28: Question[] = [
 export const quizPart29: Question[] = [
   {
     id: 'q220',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'What is your probable diagnosis? ________',
     questionAr: 'What is your probable diagnosis? ________',
     type: 'fill-blank',
@@ -2812,7 +2812,7 @@ export const quizPart29: Question[] = [
   },
   {
     id: 'q221',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'Suggest the biochemical investigations to confirm your diagnosis. ________',
     questionAr: 'Suggest the biochemical investigations to confirm your diagnosis. ________',
     type: 'fill-blank',
@@ -2824,7 +2824,7 @@ export const quizPart29: Question[] = [
   },
   {
     id: 'q222',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'Enumerate causes of hypothyroidism: ________',
     questionAr: 'Enumerate causes of hypothyroidism: ________',
     type: 'fill-blank',
@@ -2836,7 +2836,7 @@ export const quizPart29: Question[] = [
   },
   {
     id: 'q223',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'Enumerate manifestations of myxedema: ________',
     questionAr: 'Enumerate manifestations of myxedema: ________',
     type: 'fill-blank',
@@ -2848,7 +2848,7 @@ export const quizPart29: Question[] = [
   },
   {
     id: 'q224',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'The most common cause of hypothyroidism where iodine intake is sufficient is:',
     questionAr: 'The most common cause of hypothyroidism where iodine intake is sufficient is:',
     type: 'multiple-choice',
@@ -2860,7 +2860,7 @@ export const quizPart29: Question[] = [
   },
   {
     id: 'q225',
-    image: '/questions/case29.jpg',
+    image: '/biochemistry-quiz/questions/case29.jpg',
     question: 'Mention the types of hypothyroidism: ________',
     questionAr: 'Mention the types of hypothyroidism: ________',
     type: 'fill-blank',
@@ -2876,7 +2876,7 @@ export const quizPart29: Question[] = [
 export const quizPart30: Question[] = [
   {
     id: 'q226',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2888,7 +2888,7 @@ export const quizPart30: Question[] = [
   },
   {
     id: 'q227',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'Mention its causes: ________',
     questionAr: 'Mention its causes: ________',
     type: 'fill-blank',
@@ -2900,7 +2900,7 @@ export const quizPart30: Question[] = [
   },
   {
     id: 'q228',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'The deficient hormone is:',
     questionAr: 'The deficient hormone is:',
     type: 'multiple-choice',
@@ -2912,7 +2912,7 @@ export const quizPart30: Question[] = [
   },
   {
     id: 'q229',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'Name the hormones secreted by the thyroid gland: ________',
     questionAr: 'Name the hormones secreted by the thyroid gland: ________',
     type: 'fill-blank',
@@ -2924,7 +2924,7 @@ export const quizPart30: Question[] = [
   },
   {
     id: 'q230',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'Parathyroid hormone:',
     questionAr: 'Parathyroid hormone:',
     type: 'multiple-choice',
@@ -2936,7 +2936,7 @@ export const quizPart30: Question[] = [
   },
   {
     id: 'q231',
-    image: '/questions/case30.jpg',
+    image: '/biochemistry-quiz/questions/case30.jpg',
     question: 'Enumerate the features of cretinism: ________',
     questionAr: 'Enumerate the features of cretinism: ________',
     type: 'fill-blank',
@@ -2952,7 +2952,7 @@ export const quizPart30: Question[] = [
 export const quizPart31: Question[] = [
   {
     id: 'q232',
-    image: '/questions/case31.jpg',
+    image: '/biochemistry-quiz/questions/case31.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -2964,7 +2964,7 @@ export const quizPart31: Question[] = [
   },
   {
     id: 'q233',
-    image: '/questions/case31.jpg',
+    image: '/biochemistry-quiz/questions/case31.jpg',
     question: 'Mention its causes: ________',
     questionAr: 'Mention its causes: ________',
     type: 'fill-blank',
@@ -2976,7 +2976,7 @@ export const quizPart31: Question[] = [
   },
   {
     id: 'q234',
-    image: '/questions/case31.jpg',
+    image: '/biochemistry-quiz/questions/case31.jpg',
     question: 'Cushing syndrome is caused by excess:',
     questionAr: 'Cushing syndrome is caused by excess:',
     type: 'multiple-choice',
@@ -2988,7 +2988,7 @@ export const quizPart31: Question[] = [
   },
   {
     id: 'q235',
-    image: '/questions/case31.jpg',
+    image: '/biochemistry-quiz/questions/case31.jpg',
     question: 'Mention other symptoms: ________',
     questionAr: 'Mention other symptoms: ________',
     type: 'fill-blank',
@@ -3004,7 +3004,7 @@ export const quizPart31: Question[] = [
 export const quizPart32: Question[] = [
   {
     id: 'q236',
-    image: '/questions/case32.jpg',
+    image: '/biochemistry-quiz/questions/case32.jpg',
     question: 'What is your diagnosis? ________',
     questionAr: 'What is your diagnosis? ________',
     type: 'fill-blank',
@@ -3016,7 +3016,7 @@ export const quizPart32: Question[] = [
   },
   {
     id: 'q237',
-    image: '/questions/case32.jpg',
+    image: '/biochemistry-quiz/questions/case32.jpg',
     question: 'Which hormones are deficient?: ________',
     questionAr: 'Which hormones are deficient?: ________',
     type: 'fill-blank',
@@ -3028,7 +3028,7 @@ export const quizPart32: Question[] = [
   },
   {
     id: 'q238',
-    image: '/questions/case32.jpg',
+    image: '/biochemistry-quiz/questions/case32.jpg',
     question: 'Mention causes: ________',
     questionAr: 'Mention causes: ________',
     type: 'fill-blank',
@@ -3040,7 +3040,7 @@ export const quizPart32: Question[] = [
   },
   {
     id: 'q239',
-    image: '/questions/case32.jpg',
+    image: '/biochemistry-quiz/questions/case32.jpg',
     question: 'Enumerate functions of the endocrine system: ________',
     questionAr: 'Enumerate functions of the endocrine system: ________',
     type: 'fill-blank',
@@ -3052,7 +3052,7 @@ export const quizPart32: Question[] = [
   },
   {
     id: 'q240',
-    image: '/questions/case32.jpg',
+    image: '/biochemistry-quiz/questions/case32.jpg',
     question: 'Endocrine disorders may be due to:',
     questionAr: 'Endocrine disorders may be due to:',
     type: 'multiple-choice',
@@ -3068,7 +3068,7 @@ export const quizPart32: Question[] = [
 export const quizPart33: Question[] = [
   {
     id: 'q241',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Define the endocrine system. ________',
     questionAr: 'Define the endocrine system. ________',
     type: 'fill-blank',
@@ -3080,7 +3080,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q242',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Enumerate the major endocrine glands and their hormones: ________',
     questionAr: 'Enumerate the major endocrine glands and their hormones: ________',
     type: 'fill-blank',
@@ -3092,7 +3092,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q243',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Other organs that secrete hormones in addition to their other functions include:',
     questionAr: 'Other organs that secrete hormones in addition to their other functions include:',
     type: 'multiple-choice',
@@ -3104,7 +3104,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q244',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Hormones are ...... and are classified into ...... types:',
     questionAr: 'Hormones are ...... and are classified into ...... types:',
     type: 'multiple-choice',
@@ -3116,7 +3116,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q245',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'The mechanism of action of hormones is:',
     questionAr: 'The mechanism of action of hormones is:',
     type: 'multiple-choice',
@@ -3128,7 +3128,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q246',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Types of hormone receptors include:',
     questionAr: 'Types of hormone receptors include:',
     type: 'multiple-choice',
@@ -3140,7 +3140,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q247',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'The thyroid gland is:',
     questionAr: 'The thyroid gland is:',
     type: 'multiple-choice',
@@ -3152,7 +3152,7 @@ export const quizPart33: Question[] = [
   },
   {
     id: 'q248',
-    image: '/questions/case33.jpg',
+    image: '/biochemistry-quiz/questions/case33.jpg',
     question: 'Enumerate the functions of the endocrine system: ________',
     questionAr: 'Enumerate the functions of the endocrine system: ________',
     type: 'fill-blank',
